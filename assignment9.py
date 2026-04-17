@@ -1,4 +1,13 @@
 def rainfall_report(raw_data, threshold_str, delimiter):
+        """ 
+    Processes raw rainfall data for a station and returns a formatted report including these: 
+    -Station name
+    -Total number of readings
+    -Best(minimum) rainfall value
+    -Worst(maximum) rainfall value
+    -Number of readings above the threshold
+    -All readings joined by the given delimeter
+    """
     cleaned = raw_data.strip().split()
     formatted = " ".join(cleaned)
     raw_parts = formatted.split("|")
